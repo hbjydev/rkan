@@ -195,9 +195,9 @@ specifiers = ["0.78.0"]
 repository = "github.com/oxc-project/oxc"
 
 [[tools.rust]]
-version = "1.100.0"
+version = "1.100.1"
 backend = "core:rust"
-specifiers = ["1.100.0"]
+specifiers = ["1.100.1"]
 
 [[tools.shellcheck]]
 version = "0.11.0"
