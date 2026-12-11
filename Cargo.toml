@@ -28,7 +28,7 @@ regex = "1"
 tracing-indicatif = "0.3"
 indicatif = "0.18"
 indexmap = { version = "2", features = ["serde"] }
-octocrab = { version = "0.54.9", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
+octocrab = { version = "0.55.0", default-features = false, features = ["default-client", "rustls", "rustls-ring"] }
 
 [package.metadata.binstall]
 pkg-url = "{ repo }/releases/download/v{ version }/{ name }-v{ version }-{ target-arch }-{ target-vendor }-{ os-name }-{ target-libc }{ binary-ext }"
