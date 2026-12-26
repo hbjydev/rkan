@@ -1,5 +1,83 @@
 # Changelog
 
+## [0.3.8](https://github.com/hbjydev/rkan/compare/v0.3.7...v0.3.8) (2026-12-26)
+
+
+### Features
+
+* **rust:** update crate indexmap (2.14.2 → 2.15.0) ([#55](https://github.com/hbjydev/rkan/issues/55)) ([f8013bf](https://github.com/hbjydev/rkan/commit/f8013bf6ed9f1dc4128a8bf4973558a8b56b4553))
+* **rust:** update crate tokio (1.54.2 → 1.55.0) ([#64](https://github.com/hbjydev/rkan/issues/64)) ([89859a0](https://github.com/hbjydev/rkan/commit/89859a00d086522fe69810bdb79a84f14b76d2bb))
+* **rust:** update crate zip (9.6.0 → 9.8.2) ([#30](https://github.com/hbjydev/rkan/issues/30)) ([ea9dcaf](https://github.com/hbjydev/rkan/commit/ea9dcaf0e9829af8a630bc08099ac1fadd211e6b))
+* **rust:** update crate zip (9.8.2 → 9.9.0) ([#43](https://github.com/hbjydev/rkan/issues/43)) ([eed5952](https://github.com/hbjydev/rkan/commit/eed5952996b322aba1c8f50347cb88f1a7a57018))
+* **rust:** update crate zip (9.9.0 → 9.10.0) ([#60](https://github.com/hbjydev/rkan/issues/60)) ([6b10a8e](https://github.com/hbjydev/rkan/commit/6b10a8e8b3f88e856082ca81f6854649e2a28d3e))
+
+
+### Bug Fixes
+
+* **rust:** update crate chrono (0.4.45 → 0.4.46) ([#53](https://github.com/hbjydev/rkan/issues/53)) ([0dd1f7d](https://github.com/hbjydev/rkan/commit/0dd1f7d359328cafaa6df6e82709dc4d23de85d0))
+* **rust:** update crate clap (4.6.9 → 4.6.10) ([#39](https://github.com/hbjydev/rkan/issues/39)) ([68705d1](https://github.com/hbjydev/rkan/commit/68705d1e1b2f9030db77b757dc2513bfe74557d5))
+* **rust:** update crate serde (1.0.229 → 1.0.230) ([#51](https://github.com/hbjydev/rkan/issues/51)) ([37ba647](https://github.com/hbjydev/rkan/commit/37ba647762c0bc6f28853a3d9c109e884025a2e9))
+* **rust:** update crate serde_json (1.0.154 → 1.0.157) ([#49](https://github.com/hbjydev/rkan/issues/49)) ([2c85b60](https://github.com/hbjydev/rkan/commit/2c85b608a713dcf40ca75b0b29f38733bba2aaa3))
+* **rust:** update crate sha2 (0.11.1 → 0.11.2) ([#41](https://github.com/hbjydev/rkan/issues/41)) ([5b0c57c](https://github.com/hbjydev/rkan/commit/5b0c57c338597fbed0e7181f2cea1570b77e00dd))
+* **rust:** update crate sha2 (0.11.2 → 0.11.3) ([#45](https://github.com/hbjydev/rkan/issues/45)) ([3649dfc](https://github.com/hbjydev/rkan/commit/3649dfcb122479bd5adbb085b0f5951a765d7be9))
+* **rust:** update crate thiserror (2.0.21 → 2.0.24) ([#66](https://github.com/hbjydev/rkan/issues/66)) ([7052937](https://github.com/hbjydev/rkan/commit/705293735cac8f6cb00d5dc89d3090a95436220d))
+* **rust:** update crate tokio (1.54.1 → 1.54.2) ([#54](https://github.com/hbjydev/rkan/issues/54)) ([06223aa](https://github.com/hbjydev/rkan/commit/06223aa4c263f4b282ab9815db139865cb65597f))
+* **rust:** update crate toml (1.2.1+spec-1.1.0 → 1.2.2) ([#34](https://github.com/hbjydev/rkan/issues/34)) ([1704879](https://github.com/hbjydev/rkan/commit/1704879606ae4f3413734c554c7645dac39e888d))
+* **rust:** update crate toml (1.2.2+spec-1.1.0 → 1.2.3) ([#40](https://github.com/hbjydev/rkan/issues/40)) ([38f06b5](https://github.com/hbjydev/rkan/commit/38f06b5192fa4610e637caba7de131170b075308))
+* **rust:** update crate zip (9.10.0 → 9.10.1) ([#65](https://github.com/hbjydev/rkan/issues/65)) ([183baad](https://github.com/hbjydev/rkan/commit/183baad89fe723e934dbc60d838e522f4553a3de))
+* **rust:** update tokio-tracing monorepo ([#58](https://github.com/hbjydev/rkan/issues/58)) ([e3e339d](https://github.com/hbjydev/rkan/commit/e3e339dba602394e74b00fbc40971e6acc38c2cb))
+
+
+### Documentation
+
+* **demo:** refresh terminal recording ([a1ce664](https://github.com/hbjydev/rkan/commit/a1ce664b396d57e5914a75cee3d4ad3b66f2f17c))
+* **demo:** refresh terminal recording ([43c4120](https://github.com/hbjydev/rkan/commit/43c4120ffc95aae357d6938b186e43481adede89))
+* **demo:** refresh terminal recording ([7b3ab6f](https://github.com/hbjydev/rkan/commit/7b3ab6fab1f62eb9c054fa4f6865553ba6043a07))
+* **demo:** refresh terminal recording ([7e88e96](https://github.com/hbjydev/rkan/commit/7e88e96c5a3a917d199a50249e7d01e2a488b4bc))
+* **demo:** refresh terminal recording ([2947100](https://github.com/hbjydev/rkan/commit/2947100bf9ffc3e092c66c6e665b9df8c1973832))
+* **demo:** refresh terminal recording ([6ddf6c4](https://github.com/hbjydev/rkan/commit/6ddf6c42fee08174697b652cec7fb177287dbc6a))
+* **demo:** refresh terminal recording ([6032783](https://github.com/hbjydev/rkan/commit/603278399d2cb16145ec9b774a506ac8f2c292c6))
+* **demo:** refresh terminal recording ([a9489db](https://github.com/hbjydev/rkan/commit/a9489db6e8304b1dceb79749cf03a7d2490c0e0a))
+* **demo:** refresh terminal recording ([8334de4](https://github.com/hbjydev/rkan/commit/8334de416bf5b12e3419a2122b28b016158b8c23))
+* **demo:** refresh terminal recording ([a50840b](https://github.com/hbjydev/rkan/commit/a50840b986cd5923d9fbcfaddd4ec059cca1c7e7))
+* **demo:** refresh terminal recording ([64359e1](https://github.com/hbjydev/rkan/commit/64359e13e8ceb2d65f76bea0fdec7348991f4560))
+* **demo:** refresh terminal recording ([fa3f636](https://github.com/hbjydev/rkan/commit/fa3f63606c4c5446b01c967aa34dac03c973a4e2))
+* **demo:** refresh terminal recording ([dd4ac24](https://github.com/hbjydev/rkan/commit/dd4ac249e2967a45e5cf99926aa89b5b3f6895db))
+* **demo:** refresh terminal recording ([ea00d9a](https://github.com/hbjydev/rkan/commit/ea00d9ab6270660ca305b00f3d2f180e4ef17305))
+* **demo:** refresh terminal recording ([a8b9770](https://github.com/hbjydev/rkan/commit/a8b977081cb15fb73c3801827f310bbfc0425499))
+* **demo:** refresh terminal recording ([6f3ba71](https://github.com/hbjydev/rkan/commit/6f3ba716208983632e7395b8e263b7f49955a963))
+* **demo:** refresh terminal recording ([f1d0316](https://github.com/hbjydev/rkan/commit/f1d0316d5602dba521a07eaf32f7a673efe18438))
+* **demo:** refresh terminal recording ([8ba96cd](https://github.com/hbjydev/rkan/commit/8ba96cd26a07908a8951bc0fa60a67312df40dc3))
+* **demo:** refresh terminal recording ([84962b2](https://github.com/hbjydev/rkan/commit/84962b2f49057709c78cc6dabe2e1fda231a15e9))
+* **demo:** refresh terminal recording ([041dcd8](https://github.com/hbjydev/rkan/commit/041dcd80ea3485805353f4c91a8d1dda3872618f))
+* **demo:** refresh terminal recording ([90f60a9](https://github.com/hbjydev/rkan/commit/90f60a9b05bfa299668e281672d70aa9c6b6b4cc))
+* **demo:** refresh terminal recording ([aa381f8](https://github.com/hbjydev/rkan/commit/aa381f846ab9271673dbb7973cafce7e8b071c90))
+* **demo:** refresh terminal recording ([68e0af6](https://github.com/hbjydev/rkan/commit/68e0af6003d7f3fe060c565f5f4e1fe229077b92))
+* **demo:** refresh terminal recording ([e58e498](https://github.com/hbjydev/rkan/commit/e58e498424eaeb96fd6cc8d7bf604e1bc801609b))
+* **demo:** refresh terminal recording ([eeff7a4](https://github.com/hbjydev/rkan/commit/eeff7a4eb9e2f54a5021cb7d1f330350abc9a0a5))
+* **demo:** refresh terminal recording ([32122f3](https://github.com/hbjydev/rkan/commit/32122f3fb82f6a0be06b5fcb9e43da6e4885416c))
+* **demo:** refresh terminal recording ([dbe377d](https://github.com/hbjydev/rkan/commit/dbe377df887a926e88afd4a97180571ebedea716))
+* **demo:** refresh terminal recording ([8b006eb](https://github.com/hbjydev/rkan/commit/8b006eb55302ee5b68b4e5d4c1168134c820a340))
+* **demo:** refresh terminal recording ([7b6634d](https://github.com/hbjydev/rkan/commit/7b6634d1d36595c912d8a3ae8cef9101b22c0315))
+* **demo:** refresh terminal recording ([fc30f6d](https://github.com/hbjydev/rkan/commit/fc30f6d83790ca6395b8fa65bec681e865bae9b5))
+
+
+### Miscellaneous Chores
+
+* **github-action:** update action googleapis/release-please-action (v5.0.0 → v5.0.1) ([#50](https://github.com/hbjydev/rkan/issues/50)) ([4b62ca8](https://github.com/hbjydev/rkan/commit/4b62ca8832ea58b8860bc7a211e04eb9a56d79ee))
+* **github-action:** update action googleapis/release-please-action (v5.0.1 → v5.0.2) ([#52](https://github.com/hbjydev/rkan/issues/52)) ([903cad4](https://github.com/hbjydev/rkan/commit/903cad47060a7361b7a94c41e63c2e72e7b188c9))
+* **github-action:** update action googleapis/release-please-action (v5.0.2 → v5.0.3) ([#57](https://github.com/hbjydev/rkan/issues/57)) ([082cde7](https://github.com/hbjydev/rkan/commit/082cde7a1057e4d50f43673125c466ed0e3a4e5d))
+* **github-action:** update action googleapis/release-please-action (v5.0.3 → v5.0.4) ([#62](https://github.com/hbjydev/rkan/issues/62)) ([a510d2b](https://github.com/hbjydev/rkan/commit/a510d2b5e74a65489f1eb3cd38745ba9443a8544))
+* **mise:** update mise tools ([#48](https://github.com/hbjydev/rkan/issues/48)) ([cd9e140](https://github.com/hbjydev/rkan/commit/cd9e140331d72b407ba9ff4a0b9fc375ae77e429))
+* **mise:** update tool hk (2.12.0 → 2.13.0) ([#32](https://github.com/hbjydev/rkan/issues/32)) ([b657ec2](https://github.com/hbjydev/rkan/commit/b657ec26ff1ff12fb62717db6a7e9b86b7b7694c))
+* **mise:** update tool hk (2.13.0 → 2.14.0) ([#38](https://github.com/hbjydev/rkan/issues/38)) ([ed2264b](https://github.com/hbjydev/rkan/commit/ed2264bd86149c77b45297feb2c9d64af982aacc))
+* **mise:** update tool hk (2.14.0 → 2.15.0) ([#46](https://github.com/hbjydev/rkan/issues/46)) ([4b9dce2](https://github.com/hbjydev/rkan/commit/4b9dce289379572ab6809a19683b4973a56a6fee))
+* **mise:** update tool hk (2.16.0 → 2.17.0) ([#59](https://github.com/hbjydev/rkan/issues/59)) ([c8ee710](https://github.com/hbjydev/rkan/commit/c8ee7108066cc58f06f393df0c789792dfb22290))
+* **mise:** update tool hk (2.17.0 → 2.18.0) ([#63](https://github.com/hbjydev/rkan/issues/63)) ([ba6eaba](https://github.com/hbjydev/rkan/commit/ba6eabaf51680a290e45cfa1f23e1e4ca7463fd6))
+* **mise:** update tool jactionlint (2.6.0 → v2.7.0) ([#44](https://github.com/hbjydev/rkan/issues/44)) ([1bbbb34](https://github.com/hbjydev/rkan/commit/1bbbb340c147ad9ededb7be9dbde0f88cb71dbff))
+* **mise:** update tool jactionlint (2.7.1 → v2.7.2) ([#56](https://github.com/hbjydev/rkan/issues/56)) ([93e57c3](https://github.com/hbjydev/rkan/commit/93e57c3eeb53c79f24b99e03176481af597ad9cd))
+* **mise:** update tool rust (1.100.0 → 1.100.1) ([#42](https://github.com/hbjydev/rkan/issues/42)) ([2cea415](https://github.com/hbjydev/rkan/commit/2cea415776e261c2a16cfb94b22ba8e2a383b106))
+
 ## [0.3.7](https://github.com/hbjydev/rkan/compare/v0.3.6...v0.3.7) (2026-11-24)
 
 
